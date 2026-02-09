@@ -48,13 +48,18 @@ Offline Device / Hospital System Output
 multi-disease-prediction-system/
 │
 ├── data/                # Datasets
+
 ├── models/              # Trained ML models (.pkl)
+
 ├── scalers/             # Feature scalers
+
 ├── src/
 │   ├── train/           # Training scripts
 │   ├── explain/         # SHAP explanation scripts
 │   └── predict.py       # Unified prediction script
+
 ├── requirements.txt
+
 └── README.md
 
 ⚙️ Tech Stack
@@ -72,6 +77,7 @@ Deployment Ready: Raspberry Pi, Edge devices
 Future Integration: Hospital Management Systems (HMS)
 
 ▶️ How to Run
+
 1️⃣ Install dependencies
 pip install -r requirements.txt
 
@@ -111,3 +117,4 @@ Improves trust, transparency, and clinical usability
 Murali Dharan Sanapala
 B.Tech CSE | AI & ML Enthusiast
 GitHub: https://github.com/mdsanapala
+
